@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>backpatching switch case</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>backpatching switch case</h1>
+            <p>Topic: <strong>backpatching switch case</strong></p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="code-input">Enter Switch Case Code:</label>
+                <textarea id="code-input" placeholder="switch (E) {&#10;  case 1:&#10;    A = B;&#10;    break;&#10;  case 2:&#10;    C = D;&#10;    break;&#10;  default:&#10;    E = F;&#10;}"></textarea>
+                <div class="button-container">
+                    <button id="simulate-btn">Simulate Backpatching</button>
+                    <button id="clear-btn" class="secondary">Clear</button>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <h2>Step-by-Step Solution</h2>
+                <div id="solution-container" class="solution-container">
+                    <div class="empty-state">
+                        <p>Enter your switch-case code and click "Simulate" to see the backpatching steps.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
